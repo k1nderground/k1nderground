@@ -40,9 +40,9 @@ A readable data-transfer format for MySQL. Version 2.0 adds views, triggers, sto
 A 2D learning game: build a server on a budget, wire the components, and solve a hands-on PHP exercise.
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Cardboard-Rockets/Pinch-of-theft"><img width="390" src="https://raw.githubusercontent.com/k1nderground/k1nderground/main/assets/pinch-of-theft.svg" alt="Pinch of Theft"></a><br>
+<a href="https://github.com/Cardboard-Rockets/Pinch-of-theft"><img width="390" src="https://raw.githubusercontent.com/k1nderground/k1nderground/main/assets/pinch-of-theft.svg?v=2" alt="Pinch of Theft: a security camera and the robot D.A.M.E.K. outside a locked door"></a><br>
 <strong><a href="https://github.com/Cardboard-Rockets/Pinch-of-theft">Pinch of Theft</a></strong> · Cardboard Rockets<br>
-A team game built in Unity. The repository includes a house scene, character navigation, and gameplay scripts.
+A cyberpunk puzzle heist. Take over security cameras and solve puzzles to open a route for your robot, D.A.M.E.K. Your target is a corrupt politician’s server and the evidence it holds.
 </td>
 </tr>
 <tr>
