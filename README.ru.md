@@ -40,7 +40,7 @@
 Обучающая 2D-игра: собери сервер в рамках бюджета, соедини блоки и реши практическую задачу по PHP.
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Cardboard-Rockets/Pinch-of-theft"><img width="390" src="https://raw.githubusercontent.com/k1nderground/k1nderground/main/assets/pinch-of-theft.svg?v=2" alt="Pinch of Theft: a security camera and the robot D.A.M.E.K. outside a locked door"></a><br>
+<a href="https://github.com/Cardboard-Rockets/Pinch-of-theft"><img width="390" src="https://raw.githubusercontent.com/k1nderground/k1nderground/main/assets/pinch-of-theft.svg?v=3" alt="Pinch of Theft: a security camera and the cat-eared robot D.A.M.E.K. outside a locked door"></a><br>
 <strong><a href="https://github.com/Cardboard-Rockets/Pinch-of-theft">Pinch of Theft</a></strong> · Cardboard Rockets<br>
 A cyberpunk puzzle heist. Take over security cameras and solve puzzles to open a route for your robot, D.A.M.E.K. Your target is a corrupt politician’s server and the evidence it holds.
 </td>

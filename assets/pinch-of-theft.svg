@@ -19,14 +19,17 @@
 <path d="M38 66v13h19" fill="none" stroke="#d28c95" stroke-width="3" stroke-linecap="round"/>
 <circle cx="25" cy="48" r="3" fill="#492633"/>
 </g>
-<!-- D.A.M.E.K. -->
-<path d="M79 107v-12l10-7m0 0 2-4" stroke="#ffbfb1" stroke-width="2.5" stroke-linecap="round"/>
-<rect x="61" y="106" width="70" height="44" rx="14" fill="#b46f80" stroke="#ffc7b6" stroke-width="2.5"/>
-<rect x="70" y="115" width="51" height="22" rx="9" fill="#4a2d42"/>
-<path d="M81 125h8m12 0h8" stroke="#ffbfab" stroke-width="4" stroke-linecap="round"/>
-<path d="M76 151h39l9 15h-55z" fill="#8d546e" stroke="#e9a1a1" stroke-width="2"/>
-<rect x="62" y="168" width="71" height="17" rx="8" fill="#4b2d42" stroke="#e9a1a1" stroke-width="2"/>
-<path d="M76 176h8m10 0h8m10 0h8" stroke="#e9a1a1" stroke-width="2" stroke-linecap="round"/>
+<!-- D.A.M.E.K.: cat-eared display and rounded service-robot chassis -->
+<path d="M75 132h30c12 8 21 21 25 41v9q0 12-15 12H61q-14 0-14-12v-8c4-18 15-35 28-42Z" fill="#ebbbb2" stroke="#ffe0cc" stroke-width="2.5"/>
+<path d="M64 151q1-9 13-9h19q11 0 15 9l8 24H56Z" fill="#4a2d42" stroke="#a56d81" stroke-width="2"/>
+<path d="M60 158h55m-58 9h60" stroke="#e3a9a9" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M46 177q42 9 84 0v7q0 10-15 10H61q-14 0-15-10Z" fill="#8d546e" stroke="#ffbfb1" stroke-width="2"/>
+<circle cx="87" cy="185" r="2" fill="#ffd7a8"/>
+<path d="M58 103 58 86q0-5 5-2l18 13h18l18-13q5-3 5 2v17c5 4 8 10 8 18 0 15-15 23-40 23s-40-8-40-23q0-10 8-18Z" fill="#f3c9bb" stroke="#ffe0cc" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M64 92 65 104l12-3Zm51 0-1 12-12-3Z" fill="#b46f80"/>
+<rect x="57" y="106" width="66" height="31" rx="14" fill="#422b40"/>
+<path d="M70 120q4-7 8 0m24 0q4-7 8 0m-26 5q3 5 6 0 3 5 6 0" fill="none" stroke="#ffd19f" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M65 125h5m40 0h5" stroke="#ce8498" stroke-width="2" stroke-linecap="round"/>
 <circle cx="198" cy="26" r="3" fill="#ffbfb1"/>
 <path d="M170 26h20" stroke="#ffbfb1" stroke-width="2" stroke-linecap="round"/>
 </g>
