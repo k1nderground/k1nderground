@@ -47,14 +47,14 @@ A team game built in Unity. The repository includes a house scene, character nav
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/k1nderground/UnderPressure"><img width="390" src="https://raw.githubusercontent.com/k1nderground/k1nderground/main/assets/under-pressure.svg" alt="UnderPressure"></a><br>
+<a href="https://github.com/k1nderground/UnderPressure"><img width="390" src="https://raw.githubusercontent.com/k1nderground/k1nderground/main/assets/under-pressure.svg?v=2" alt="UnderPressure: a balloon-powered skateboard against a burning city skyline"></a><br>
 <strong><a href="https://github.com/k1nderground/UnderPressure">UnderPressure</a></strong> · Personal project<br>
-A personal Unity game where I iterated on level design and player controls.
+A Unity escape game set in a city being torn apart by fire. Inflate a balloon attached to your skateboard and use the escaping air to propel the board forward. Time each burst to keep moving through the collapsing streets.
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/k1nderground/NEPALIS"><img width="390" src="https://raw.githubusercontent.com/k1nderground/k1nderground/main/assets/nepalis.svg" alt="NEPALIS"></a><br>
+<a href="https://github.com/k1nderground/NEPALIS"><img width="390" src="https://raw.githubusercontent.com/k1nderground/k1nderground/main/assets/nepalis.svg?v=2" alt="NEPALIS: a glowing phone held below an illuminated bedroom doorway"></a><br>
 <strong><a href="https://github.com/k1nderground/NEPALIS">NEPALIS</a></strong> · Personal project<br>
-A personal Unity project with multiple levels.
+A Unity stealth-horror game inspired by Five Nights at Freddy’s. Play as a child secretly watching TikTok after bedtime. Keep an eye on the door and hide your phone before your parents catch you.
 </td>
 </tr>
 </table>
