@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="264" viewBox="0 0 700 264" role="img" aria-labelledby="name">
+<title id="name">InSource — Client support, in one place</title>
+<defs><linearGradient id="background" x1="0%" y1="0%" x2="100%" y2="100%" gradientUnits="objectBoundingBox"><stop stop-color="#101d2e"/><stop offset="100%" stop-color="#214356"/></linearGradient><pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse"><path d="M23 0H0V23" fill="none" stroke="#537584" stroke-width="1"/></pattern></defs>
+<rect x="1" y="1" width="698" height="262" rx="24" fill="url(#background)" stroke="#537584" stroke-width="2"/>
+<rect x="443" y="14" width="243" height="236" rx="17" fill="url(#grid)" opacity=".33"/>
+<circle cx="555" cy="130" r="100" fill="none" stroke="#537584" stroke-width="1" stroke-dasharray="3 7" opacity=".8"/>
+<path d="M650 40h16m-8-8v16M642 215h12m-6-6v12" fill="none" stroke="#a8f4dc" stroke-width="2" stroke-linecap="round" opacity=".65"/>
+<g transform="translate(459 54) rotate(-8 88 64)"><rect x="4" y="12" width="172" height="128" rx="18" fill="#132437" stroke="#78b7b9" stroke-width="2"/><path d="M5 42h170M51 43v96" stroke="#537584" stroke-width="2"/><circle cx="23" cy="27" r="4" fill="#a8f4dc"/><circle cx="36" cy="27" r="4" fill="#7197a7"/><path d="M18 59h20M18 72h15M18 84h17" stroke="#6b909e" stroke-width="3" stroke-linecap="round"/><rect x="66" y="55" width="86" height="29" rx="8" fill="#a8f4dc"/><path d="M75 66h52m-52 8h35m-39 9-5 7v-10" fill="none" stroke="#214356" stroke-width="3" stroke-linecap="round"/><rect x="82" y="98" width="74" height="24" rx="7" fill="#386376"/><path d="M96 109h43" stroke="#d7f6ef" stroke-width="3" stroke-linecap="round"/></g>
+<circle cx="36" cy="43" r="4" fill="#a8f4dc"/>
+<text x="50" y="49" fill="#a8f4dc" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="16" letter-spacing="1">01 / FLAGSHIP · B2B PLATFORM</text>
+<text x="32" y="122" fill="#f3fbff" font-family="system-ui,Arial,sans-serif" font-weight="800" font-size="64" letter-spacing="-2">InSource</text>
+<text x="36" y="161" fill="#c2d7e6" font-family="system-ui,Arial,sans-serif" font-size="23">Client support, in one place</text>
+<path d="M35 196h159" stroke="#537584" stroke-width="1"/>
+<text x="36" y="224" fill="#a8f4dc" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" font-weight="600" letter-spacing="1">REACT  /  TYPESCRIPT  /  MYSQL</text>
+</svg>

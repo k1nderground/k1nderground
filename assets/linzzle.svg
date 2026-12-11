@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="264" viewBox="0 0 700 264" role="img" aria-labelledby="name">
+<title id="name">Linzzle — Build a server. Learn by playing.</title>
+<defs><linearGradient id="background" x1="0%" y1="0%" x2="100%" y2="100%" gradientUnits="objectBoundingBox"><stop stop-color="#17312e"/><stop offset="100%" stop-color="#35635a"/></linearGradient><pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse"><path d="M23 0H0V23" fill="none" stroke="#6e9a80" stroke-width="1"/></pattern></defs>
+<rect x="1" y="1" width="698" height="262" rx="24" fill="url(#background)" stroke="#6e9a80" stroke-width="2"/>
+<rect x="443" y="14" width="243" height="236" rx="17" fill="url(#grid)" opacity=".33"/>
+<circle cx="555" cy="130" r="100" fill="none" stroke="#6e9a80" stroke-width="1" stroke-dasharray="3 7" opacity=".8"/>
+<path d="M650 40h16m-8-8v16M642 215h12m-6-6v12" fill="none" stroke="#b9f4b4" stroke-width="2" stroke-linecap="round" opacity=".65"/>
+<g transform="translate(467 51)"><path d="M9 34 85 1l89 31-77 34z" fill="#84c2a0" stroke="#c3f0b5" stroke-width="2"/><path d="m9 34 88 32v103L9 136z" fill="#214642" stroke="#9cd7aa" stroke-width="2"/><path d="m97 66 77-34v103l-77 34z" fill="#32695d" stroke="#9cd7aa" stroke-width="2"/><path d="m19 49 67 25v15L19 64zm0 28 67 25v15L19 92zm0 28 67 25v15l-67-25z" fill="#15322f" stroke="#68a68b"/><path d="M33 59v2m0 26v2m0 26v2" stroke="#b9f4b4" stroke-width="5" stroke-linecap="round"/><path d="m111 79 48-21m-48 37 48-21m-48 37 48-21" stroke="#7ab395" stroke-width="3" stroke-linecap="round"/></g>
+<circle cx="36" cy="43" r="4" fill="#b9f4b4"/>
+<text x="50" y="49" fill="#b9f4b4" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="16" letter-spacing="1">03 / CARDBOARD ROCKETS</text>
+<text x="32" y="122" fill="#f0fff2" font-family="system-ui,Arial,sans-serif" font-weight="800" font-size="60" letter-spacing="-2">Linzzle</text>
+<text x="36" y="161" fill="#c8edcf" font-family="system-ui,Arial,sans-serif" font-size="23">Build a server. Learn by playing.</text>
+<path d="M35 196h159" stroke="#6e9a80" stroke-width="1"/>
+<text x="36" y="224" fill="#b9f4b4" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" font-weight="600" letter-spacing="1">UNITY  /  C#</text>
+</svg>

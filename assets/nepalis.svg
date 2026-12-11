@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="264" viewBox="0 0 700 264" role="img" aria-labelledby="name">
+<title id="name">NEPALIS — A Unity game project</title>
+<defs><linearGradient id="background" x1="0%" y1="0%" x2="100%" y2="100%" gradientUnits="objectBoundingBox"><stop stop-color="#202443"/><stop offset="100%" stop-color="#414976"/></linearGradient><pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse"><path d="M23 0H0V23" fill="none" stroke="#828cb5" stroke-width="1"/></pattern></defs>
+<rect x="1" y="1" width="698" height="262" rx="24" fill="url(#background)" stroke="#828cb5" stroke-width="2"/>
+<rect x="443" y="14" width="243" height="236" rx="17" fill="url(#grid)" opacity=".33"/>
+<circle cx="555" cy="130" r="100" fill="none" stroke="#828cb5" stroke-width="1" stroke-dasharray="3 7" opacity=".8"/>
+<path d="M650 40h16m-8-8v16M642 215h12m-6-6v12" fill="none" stroke="#c8d7ff" stroke-width="2" stroke-linecap="round" opacity=".65"/>
+<g transform="translate(470 38)"><circle cx="128" cy="52" r="28" fill="#a7bee9" opacity=".8"/><path d="M0 153 67 55l36 52 21-31 50 77Z" fill="#343a65" stroke="#a9b5e3" stroke-width="2" stroke-linejoin="round"/><path d="m48 82 19-27 21 32-16-3-7 7-6-10zM110 96l14-20 15 24-12-4-7 4z" fill="#c8d7ff"/><path d="m0 153 38-42 41 42m9 0 27-32 27 32" fill="#4a5585" stroke="#8392bf" stroke-width="2" stroke-linejoin="round"/><path d="M27 166h126" stroke="#909ed1" stroke-width="2" stroke-dasharray="3 7" stroke-linecap="round"/></g>
+<circle cx="36" cy="43" r="4" fill="#c8d7ff"/>
+<text x="50" y="49" fill="#c8d7ff" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="16" letter-spacing="1">06 / PERSONAL · GAME DEV</text>
+<text x="32" y="122" fill="#f6f7ff" font-family="system-ui,Arial,sans-serif" font-weight="800" font-size="61" letter-spacing="-2">NEPALIS</text>
+<text x="36" y="161" fill="#dce1fa" font-family="system-ui,Arial,sans-serif" font-size="23">A Unity game project</text>
+<path d="M35 196h159" stroke="#828cb5" stroke-width="1"/>
+<text x="36" y="224" fill="#c8d7ff" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" font-weight="600" letter-spacing="1">UNITY  /  C#</text>
+</svg>

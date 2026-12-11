@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="264" viewBox="0 0 700 264" role="img" aria-labelledby="name">
+<title id="name">CBRF 2.0 — Readable transfers for MySQL</title>
+<defs><linearGradient id="background" x1="0%" y1="0%" x2="100%" y2="100%" gradientUnits="objectBoundingBox"><stop stop-color="#251b34"/><stop offset="100%" stop-color="#4a3749"/></linearGradient><pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse"><path d="M23 0H0V23" fill="none" stroke="#92767f" stroke-width="1"/></pattern></defs>
+<rect x="1" y="1" width="698" height="262" rx="24" fill="url(#background)" stroke="#92767f" stroke-width="2"/>
+<rect x="443" y="14" width="243" height="236" rx="17" fill="url(#grid)" opacity=".33"/>
+<circle cx="555" cy="130" r="100" fill="none" stroke="#92767f" stroke-width="1" stroke-dasharray="3 7" opacity=".8"/>
+<path d="M650 40h16m-8-8v16M642 215h12m-6-6v12" fill="none" stroke="#ffd886" stroke-width="2" stroke-linecap="round" opacity=".65"/>
+<g transform="translate(484 39) rotate(9 59 75)"><path d="M18 0h71l34 34v113a10 10 0 0 1-10 10H18a10 10 0 0 1-10-10V10A10 10 0 0 1 18 0Z" fill="#352947" stroke="#edbd75" stroke-width="2"/><path d="M89 1v34h33" fill="#866552" stroke="#edbd75" stroke-width="2" stroke-linejoin="round"/><path d="M48 51v38m31-38v60" stroke="#ffd886" stroke-width="10" stroke-linecap="round"/><circle cx="48" cy="108" r="5.5" fill="#ffd886"/><path d="M37 134h57" stroke="#ae8d9f" stroke-width="3" stroke-dasharray="4 7" stroke-linecap="round"/></g>
+<circle cx="36" cy="43" r="4" fill="#ffd886"/>
+<text x="50" y="49" fill="#ffd886" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="16" letter-spacing="1">02 / FLAGSHIP · DEVELOPER TOOLS</text>
+<text x="32" y="122" fill="#fff8ec" font-family="system-ui,Arial,sans-serif" font-weight="800" font-size="62" letter-spacing="-2">CBRF 2.0</text>
+<text x="36" y="161" fill="#f4dded" font-family="system-ui,Arial,sans-serif" font-size="23">Readable transfers for MySQL</text>
+<path d="M35 196h159" stroke="#92767f" stroke-width="1"/>
+<text x="36" y="224" fill="#ffd886" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" font-weight="600" letter-spacing="1">TYPESCRIPT  /  VS CODE  /  WORKBENCH</text>
+</svg>

@@ -1,16 +1,60 @@
-## Hi there 👋
+# Daniil · k1nder
 
-<!--
-**k1nderground/k1nderground** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[Читать по-русски](https://github.com/k1nderground/k1nderground/blob/main/README.ru.md)
 
-Here are some ideas to get you started:
+I'm a full-stack developer and the founder and CEO of [Cardboard Rockets](https://github.com/Cardboard-Rockets). I build web apps and developer tools, and make Unity games with the team.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/k1nderground/insource"><img width="390" src="https://raw.githubusercontent.com/k1nderground/k1nderground/main/assets/insource.svg" alt="InSource"></a><br>
+<strong><a href="https://github.com/k1nderground/insource">InSource</a></strong> · Personal project<br>
+A support platform for outsourcing teams: tickets, conversations, and attachments in one place. I build both the frontend and backend.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Cardboard-Rockets/CBRF"><img width="390" src="https://raw.githubusercontent.com/k1nderground/k1nderground/main/assets/cbrf.svg" alt="CBRF 2.0"></a><br>
+<strong><a href="https://github.com/Cardboard-Rockets/CBRF">CBRF 2.0</a></strong> · Cardboard Rockets<br>
+A readable data-transfer format for MySQL. Version 2.0 adds views, triggers, stored procedures, and functions. Available for VS Code and MySQL Workbench.<br><a href="https://cardboard-rockets.github.io/CBRF/en/">Docs</a> · <a href="https://github.com/Cardboard-Rockets/CBRF/releases">Releases</a>
+</td>
+</tr>
+</table>
+
+## My stack
+
+| Area | Tools |
+| :-- | :-- |
+| Frontend | TypeScript, React, Vite |
+| Backend | Node.js, Fastify, Socket.IO |
+| Data & infrastructure | MySQL, Redis, Docker Compose, GitHub Actions |
+| Game development | Unity, C# |
+
+## Games and other projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Cardboard-Rockets/Linzzle"><img width="390" src="https://raw.githubusercontent.com/k1nderground/k1nderground/main/assets/linzzle.svg" alt="Linzzle"></a><br>
+<strong><a href="https://github.com/Cardboard-Rockets/Linzzle">Linzzle</a></strong> · Cardboard Rockets<br>
+A 2D learning game: build a server on a budget, wire the components, and solve a hands-on PHP exercise.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Cardboard-Rockets/Pinch-of-theft"><img width="390" src="https://raw.githubusercontent.com/k1nderground/k1nderground/main/assets/pinch-of-theft.svg" alt="Pinch of Theft"></a><br>
+<strong><a href="https://github.com/Cardboard-Rockets/Pinch-of-theft">Pinch of Theft</a></strong> · Cardboard Rockets<br>
+A team game built in Unity. The repository includes a house scene, character navigation, and gameplay scripts.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/k1nderground/UnderPressure"><img width="390" src="https://raw.githubusercontent.com/k1nderground/k1nderground/main/assets/under-pressure.svg" alt="UnderPressure"></a><br>
+<strong><a href="https://github.com/k1nderground/UnderPressure">UnderPressure</a></strong> · Personal project<br>
+A personal Unity game where I iterated on level design and player controls.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/k1nderground/NEPALIS"><img width="390" src="https://raw.githubusercontent.com/k1nderground/k1nderground/main/assets/nepalis.svg" alt="NEPALIS"></a><br>
+<strong><a href="https://github.com/k1nderground/NEPALIS">NEPALIS</a></strong> · Personal project<br>
+A personal Unity project with multiple levels.
+</td>
+</tr>
+</table>

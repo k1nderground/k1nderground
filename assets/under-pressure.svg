@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="264" viewBox="0 0 700 264" role="img" aria-labelledby="name">
+<title id="name">UnderPressure — A Unity game project</title>
+<defs><linearGradient id="background" x1="0%" y1="0%" x2="100%" y2="100%" gradientUnits="objectBoundingBox"><stop stop-color="#392729"/><stop offset="100%" stop-color="#613c30"/></linearGradient><pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse"><path d="M23 0H0V23" fill="none" stroke="#a37661" stroke-width="1"/></pattern></defs>
+<rect x="1" y="1" width="698" height="262" rx="24" fill="url(#background)" stroke="#a37661" stroke-width="2"/>
+<rect x="443" y="14" width="243" height="236" rx="17" fill="url(#grid)" opacity=".33"/>
+<circle cx="555" cy="130" r="100" fill="none" stroke="#a37661" stroke-width="1" stroke-dasharray="3 7" opacity=".8"/>
+<path d="M650 40h16m-8-8v16M642 215h12m-6-6v12" fill="none" stroke="#ffc59a" stroke-width="2" stroke-linecap="round" opacity=".65"/>
+<g transform="translate(468 40)"><path d="M24 147a72 72 0 1 1 135 0Z" fill="#482c2a" stroke="#d99274" stroke-width="3"/><path d="M39 130a54 54 0 0 1 79-47" fill="none" stroke="#a26957" stroke-width="8" stroke-linecap="round"/><path d="M118 83a54 54 0 0 1 27 47" fill="none" stroke="#ffbc91" stroke-width="8" stroke-linecap="round"/><path d="m91 126 36-32" stroke="#ffd5aa" stroke-width="6" stroke-linecap="round"/><circle cx="91" cy="126" r="9" fill="#ffd5aa"/><path d="M67 158h50" stroke="#c68870" stroke-width="3" stroke-dasharray="3 7" stroke-linecap="round"/></g>
+<circle cx="36" cy="43" r="4" fill="#ffc59a"/>
+<text x="50" y="49" fill="#ffc59a" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="16" letter-spacing="1">05 / PERSONAL · GAME DEV</text>
+<text x="32" y="122" fill="#fff6ec" font-family="system-ui,Arial,sans-serif" font-weight="800" font-size="50" letter-spacing="-2">UnderPressure</text>
+<text x="36" y="161" fill="#f4d8c6" font-family="system-ui,Arial,sans-serif" font-size="23">A Unity game project</text>
+<path d="M35 196h159" stroke="#a37661" stroke-width="1"/>
+<text x="36" y="224" fill="#ffc59a" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" font-weight="600" letter-spacing="1">UNITY  /  C#</text>
+</svg>
